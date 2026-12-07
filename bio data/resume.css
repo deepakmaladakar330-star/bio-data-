@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 11px;
+}
+
+.resume {
+    width: 750px;
+    min-height: 1050px;
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px 30px;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 115px;
+}
+
+.details h3 {
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.details p {
+    line-height: 15px;
+    margin-bottom: 5px;
+}
+
+.profile img {
+    width: 90px;
+    height: 105px;
+    object-fit: cover;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #555;
+    margin: 5px 0;
+}
+
+section {
+    margin-top: 10px;
+}
+
+.section-title {
+    background-color: #d9d9d9;
+    font-size: 13px;
+    padding: 4px;
+    margin-bottom: 7px;
+}
+
+section > p {
+    line-height: 17px;
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 8px;
+}
+
+table th,
+table td {
+    border: 1px solid #dddddd;
+    padding: 5px;
+    text-align: left;
+}
+
+table th {
+    background-color: #f7f7f7;
+    font-weight: bold;
+}
+
+table td:first-child,
+table th:first-child {
+    text-align: center;
+    width: 9%;
+}
+
+ul {
+    padding-left: 25px;
+    line-height: 20px;
+    margin-bottom: 8px;
+}
+
+.personal-info {
+    line-height: 17px;
+}
+
+.personal-info p {
+    display: flex;
+}
+
+.personal-info span {
+    display: inline-block;
+    width: 125px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.footer p {
+    margin-bottom: 7px;
+}
+
+.signature {
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+/* Print Settings */
+@media print {
+    body {
+        background: white;
+    }
+
+    .resume {
+        margin: 0 auto;
+        width: 100%;
+        min-height: 0;
+        box-shadow: none;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 780px) {
+    .resume {
+        width: 95%;
+        padding: 20px;
+        margin: 10px auto;
+    }
+
+    table {
+        font-size: 9px;
+    }
+
+    table th,
+    table td {
+        padding: 4px 2px;
+    }
+}
